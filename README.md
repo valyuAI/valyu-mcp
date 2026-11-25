@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/valyu-network-valyu-mcp-badge.png)](https://mseep.ai/app/valyu-network-valyu-mcp)
+
 # Valyu MCP Server
 
 A [Model Context Protocol](https://modelcontextprotocol.io) server for [Valyu](https://valyu.ai):
