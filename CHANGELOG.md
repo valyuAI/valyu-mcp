@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.2 - 2026-12-09
+
+### Security
+
+- The Docker image and CI run Node.js 26.15.0, the December 2026 Node.js security release
+  (https://nodejs.org/en/blog/vulnerability/december-2026-security-releases).
+
 ## 2.1.1 - 2026-11-19
 
 ### Fixed
