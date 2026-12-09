@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.2 - 2026-12-09
+
+### Security
+
+- The Docker image and CI run Node.js 26.15.0, the December 2026 Node.js security release
+  (https://nodejs.org/en/blog/vulnerability/december-2026-security-releases).
+- `cross-spawn` 7.1.2, a dependency of the MCP SDK, fixes three Windows command and argument
+  injection advisories, including GHSA-m6qr-m48x-3xhh and GHSA-w3gc-668g-rf8f.
+
 ## 2.1.1 - 2026-11-19
 
 ### Fixed
