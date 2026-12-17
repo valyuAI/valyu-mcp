@@ -2,7 +2,7 @@
 #   docker run --rm -i -e VALYU_API_KEY valyu-mcp
 
 # Base image pinned by digest: a re-pushed tag cannot change what is built.
-FROM node:26.15.0-slim@sha256:d1bc497dd8ceb2b022365a924f667bca16d1cfe64079911ede70f426a8346818
+FROM node:26.15.1-slim@sha256:4c639e467eb49f2898bf18c790355d70dbc50d4b179af2370e202e30e57d96bf
 
 ENV NODE_ENV=production
 WORKDIR /app
