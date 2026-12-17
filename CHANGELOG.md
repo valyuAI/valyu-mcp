@@ -7,6 +7,7 @@
 - The Docker image and CI run Node.js 26.15.1, which fixes a critical memory corruption bug in
   `JSON.parse()` (CVE-2026-143945,
   https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability).
+- `semver` 7.8.6, a dependency of `sharp`, fixes a ReDoS in range parsing (GHSA-rfgr-cjwv-66j6).
 
 ## 2.1.2 - 2026-12-09
 
